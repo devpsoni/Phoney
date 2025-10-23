@@ -22,7 +22,7 @@ struct ContentView: View {
                 }
                 
                 Tab("Keypad", systemImage: "circle.grid.3x3.fill") {
-                    
+                    KeypadTabView()
                 }
                 
                 Tab("Add", systemImage: "magnifyingglass", role: .search){

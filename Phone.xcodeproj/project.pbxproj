@@ -15,6 +15,7 @@
 		26690D5D2EA64B5E00671DF7 /* ContactRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */; };
 		26690D612EA6510A00671DF7 /* CallsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D602EA6510A00671DF7 /* CallsTabView.swift */; };
 		26690D632EA651DF00671DF7 /* KeypadTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D622EA651DF00671DF7 /* KeypadTabView.swift */; };
+		26690D652EAA324D00671DF7 /* KeypadButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D642EAA324D00671DF7 /* KeypadButton.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,6 +28,7 @@
 		26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactRowView.swift; sourceTree = "<group>"; };
 		26690D602EA6510A00671DF7 /* CallsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsTabView.swift; sourceTree = "<group>"; };
 		26690D622EA651DF00671DF7 /* KeypadTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeypadTabView.swift; sourceTree = "<group>"; };
+		26690D642EAA324D00671DF7 /* KeypadButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeypadButton.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -91,6 +93,7 @@
 			isa = PBXGroup;
 			children = (
 				26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */,
+				26690D642EAA324D00671DF7 /* KeypadButton.swift */,
 			);
 			path = ViewElements;
 			sourceTree = "<group>";
@@ -174,6 +177,7 @@
 				26690D632EA651DF00671DF7 /* KeypadTabView.swift in Sources */,
 				26690D5B2EA6469F00671DF7 /* ContactsView.swift in Sources */,
 				26690D5D2EA64B5E00671DF7 /* ContactRowView.swift in Sources */,
+				26690D652EAA324D00671DF7 /* KeypadButton.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
