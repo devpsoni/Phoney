@@ -6,17 +6,28 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		26690D312EA3954E00671DF7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D2E2EA3954E00671DF7 /* ContentView.swift */; };
+		26690D322EA3954E00671DF7 /* PhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D2F2EA3954E00671DF7 /* PhoneApp.swift */; };
+		26690D332EA3954E00671DF7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 26690D2D2EA3954E00671DF7 /* Assets.xcassets */; };
+		26690D362EA3957500671DF7 /* ContactsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D352EA3957500671DF7 /* ContactsViewModel.swift */; };
+		26690D5B2EA6469F00671DF7 /* ContactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D5A2EA6469F00671DF7 /* ContactsView.swift */; };
+		26690D5D2EA64B5E00671DF7 /* ContactRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */; };
+		26690D612EA6510A00671DF7 /* CallsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D602EA6510A00671DF7 /* CallsTabView.swift */; };
+		26690D632EA651DF00671DF7 /* KeypadTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26690D622EA651DF00671DF7 /* KeypadTabView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2602B94A2E8A592600ACADD0 /* Phone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Phone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		26690D2D2EA3954E00671DF7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		26690D2E2EA3954E00671DF7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		26690D2F2EA3954E00671DF7 /* PhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneApp.swift; sourceTree = "<group>"; };
+		26690D352EA3957500671DF7 /* ContactsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsViewModel.swift; sourceTree = "<group>"; };
+		26690D5A2EA6469F00671DF7 /* ContactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsView.swift; sourceTree = "<group>"; };
+		26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactRowView.swift; sourceTree = "<group>"; };
+		26690D602EA6510A00671DF7 /* CallsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsTabView.swift; sourceTree = "<group>"; };
+		26690D622EA651DF00671DF7 /* KeypadTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeypadTabView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		2602B94C2E8A592600ACADD0 /* Phone */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Phone;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		2602B9472E8A592600ACADD0 /* Frameworks */ = {
@@ -32,7 +43,7 @@
 		2602B9412E8A592600ACADD0 = {
 			isa = PBXGroup;
 			children = (
-				2602B94C2E8A592600ACADD0 /* Phone */,
+				26690D302EA3954E00671DF7 /* Phone */,
 				2602B94B2E8A592600ACADD0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +54,45 @@
 				2602B94A2E8A592600ACADD0 /* Phone.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		26690D302EA3954E00671DF7 /* Phone */ = {
+			isa = PBXGroup;
+			children = (
+				26690D5F2EA64EA000671DF7 /* ViewElements */,
+				26690D5E2EA64E1300671DF7 /* Views */,
+				26690D342EA3955200671DF7 /* ViewModel */,
+				26690D2D2EA3954E00671DF7 /* Assets.xcassets */,
+				26690D2E2EA3954E00671DF7 /* ContentView.swift */,
+				26690D2F2EA3954E00671DF7 /* PhoneApp.swift */,
+			);
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		26690D342EA3955200671DF7 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				26690D352EA3957500671DF7 /* ContactsViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		26690D5E2EA64E1300671DF7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				26690D5A2EA6469F00671DF7 /* ContactsView.swift */,
+				26690D602EA6510A00671DF7 /* CallsTabView.swift */,
+				26690D622EA651DF00671DF7 /* KeypadTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		26690D5F2EA64EA000671DF7 /* ViewElements */ = {
+			isa = PBXGroup;
+			children = (
+				26690D5C2EA64B5E00671DF7 /* ContactRowView.swift */,
+			);
+			path = ViewElements;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +109,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				2602B94C2E8A592600ACADD0 /* Phone */,
 			);
 			name = Phone;
 			packageProductDependencies = (
@@ -109,6 +156,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				26690D332EA3954E00671DF7 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +167,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				26690D312EA3954E00671DF7 /* ContentView.swift in Sources */,
+				26690D362EA3957500671DF7 /* ContactsViewModel.swift in Sources */,
+				26690D612EA6510A00671DF7 /* CallsTabView.swift in Sources */,
+				26690D322EA3954E00671DF7 /* PhoneApp.swift in Sources */,
+				26690D632EA651DF00671DF7 /* KeypadTabView.swift in Sources */,
+				26690D5B2EA6469F00671DF7 /* ContactsView.swift in Sources */,
+				26690D5D2EA64B5E00671DF7 /* ContactRowView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,11 +311,13 @@
 				DEVELOPMENT_TEAM = YG4HPK8Y44;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app needs to access your conteacts to display them in a list.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -284,11 +341,13 @@
 				DEVELOPMENT_TEAM = YG4HPK8Y44;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app needs to access your conteacts to display them in a list.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

@@ -8,16 +8,31 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            TabView {
+                Tab("Calls", systemImage: "clock.fill") {
+                    CallsTabView()
+                }
+                
+                Tab("Contacts", systemImage: "person.crop.circle.fill") {
+                    ContactsView()
+                }
+                
+                Tab("Keypad", systemImage: "circle.grid.3x3.fill") {
+                    
+                }
+                
+                Tab("Add", systemImage: "magnifyingglass", role: .search){
+                    
+                }
+            }
         }
-        .padding()
     }
 }
+
 
 #Preview {
     ContentView()
